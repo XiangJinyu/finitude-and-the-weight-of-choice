@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+
+# LaTeX auxiliary files
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.run.xml
+*.bcf
+
+# Downloaded template zip
+sn-latex-template.zip
+
+# Original template directory (keep cls/bst copies in root)
+sn-article-template/
